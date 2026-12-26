@@ -87,3 +87,16 @@ main{padding:78px 10px 28px}.paper{padding:24px 17px;border-radius:23px}
 dialog{padding:25px 18px}}
 @media(max-height:540px) and (orientation:landscape){.intro{--unit:1.59vh;padding:3vh 0}.logo{width:65vh}.rule{font-size:15px}.route{margin-bottom:4.4vh}.label{font-size:13px}#start{font-size:18px}header{padding:10px}.small{font-size:14px;min-height:40px}.choices{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){button{transition:none}}
+.l4{background:#7044a6}
+.stage:nth-child(4){--paint:#7545ae;--shadow:#4e2675}
+.stage:nth-child(4) .land{background:url(sky.webp) center/contain no-repeat}
+.route{width:calc(47 * var(--unit))}
+.stage{width:21%}
+.land{width:100%}
+.label{width:102%;padding-top:.01em}
+.tabs{flex-wrap:wrap}
+.opt span{overflow-wrap:anywhere}
+.entry p{white-space:pre-wrap}
+@media(max-aspect-ratio:6/5){.route{width:min(91vw,70svh)}}
+@media(max-width:680px){.route{width:93vw}.stage{width:22%}.label{font-size:clamp(13px,3.45vw,18px);width:108%}.label span{font-size:1.12em;width:84%}.land{width:104%}.tabs:has(:nth-child(4)){display:grid;grid-template-columns:1fr 1fr;gap:10px}.tabs button{min-height:42px}.qtitle{overflow-wrap:break-word}.bar{gap:4px}}
+@media(max-height:540px) and (orientation:landscape){.route{width:85vh}.land{width:94%}.label{font-size:13px}}
